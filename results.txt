@@ -1,0 +1,1118 @@
+
+==================================================
+Test performed at: 2025-04-06 21:02:55
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: 55400
+Algorithm:           Uniform Cost Search
+Search depth:        2
+Time elapsed:        1124.51 seconds
+Total moves:         237
+Memory used:         606.03 KB
+Peak memory used:    395635.72 KB
+States evaluated:    1565765
+--------------------------------------------------
+Moves per second:    0.211
+States per second:   1392.41
+KB per state:        0.0000006
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 21:39:24
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: 55400
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        8.82 seconds
+Total moves:         96
+Memory used:         165.48 KB
+Peak memory used:    174.80 KB
+States evaluated:    1953
+--------------------------------------------------
+Moves per second:    10.89
+States per second:   221.4787934
+KB per state:        0.0847
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 21:42:30
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: False
+Final game_state value: -1700
+Algorithm:           DFS
+Search depth:        3
+Time elapsed:        25.68 seconds
+Total moves:         19
+Memory used:         5269.50 KB
+Peak memory used:    5277.56 KB
+States evaluated:    79502
+--------------------------------------------------
+Moves per second:    0.74
+States per second:   3095.9928346
+KB per state:        0.0663
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 21:44:30
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: False
+Final game_state value: -1900
+Algorithm:           BFS
+Search depth:        3
+Time elapsed:        1.82 seconds
+Total moves:         36
+Memory used:         73.20 KB
+Peak memory used:    81.69 KB
+States evaluated:    351
+--------------------------------------------------
+Moves per second:    19.75
+States per second:   192.5397696
+KB per state:        0.2085
+==================================================
+
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 22:34:08
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: 55400
+Algorithm:           A*Algorithm
+Search depth:        2
+Time elapsed:        216.46 seconds
+Total moves:         347
+Memory used:         619.87 KB
+Peak memory used:    6984.53 KB
+States evaluated:    115901
+--------------------------------------------------
+Moves per second:    1.60
+States per second:   535.4334710
+KB per state:        0.0053
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 22:39:34
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: 55400
+Algorithm:           Weighted A*
+Search depth:        3
+Time elapsed:        208.12 seconds
+Total moves:         236
+Memory used:         509.20 KB
+Peak memory used:    3114.06 KB
+States evaluated:    115429
+--------------------------------------------------
+Moves per second:    1.13
+States per second:   554.6244733
+KB per state:        0.0044
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:22
+--------------------------------------------------
+Has won: True
+Final game_state value: 55400
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        24.16 seconds
+Total moves:         105
+Memory used:         162.46 KB
+Peak memory used:    171.78 KB
+States evaluated:    4775
+--------------------------------------------------
+Moves per second:    4.35
+States per second:   197.6734559
+KB per state:        0.0340
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:24
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        0.80 seconds
+Total moves:         14
+Memory used:         28.74 KB
+Peak memory used:    38.01 KB
+States evaluated:    119
+--------------------------------------------------
+Moves per second:    17.59
+States per second:   149.4974874
+KB per state:        0.2415
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:34
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        4
+Time elapsed:        0.40 seconds
+Total moves:         14
+Memory used:         0.00 KB
+Peak memory used:    0.00 KB
+States evaluated:    574
+--------------------------------------------------
+Moves per second:    35.35
+States per second:   1449.4949495
+KB per state:        0.0000
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:40
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        0.41 seconds
+Total moves:         14
+Memory used:         0.00 KB
+Peak memory used:    0.00 KB
+States evaluated:    840
+--------------------------------------------------
+Moves per second:    34.48
+States per second:   2068.9655172
+KB per state:        0.0000
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:41
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        0.40 seconds
+Total moves:         14
+Memory used:         0.00 KB
+Peak memory used:    0.00 KB
+States evaluated:    1059
+--------------------------------------------------
+Moves per second:    34.91
+States per second:   2640.8977556
+KB per state:        0.0000
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:42
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        0.44 seconds
+Total moves:         14
+Memory used:         0.00 KB
+Peak memory used:    0.00 KB
+States evaluated:    1239
+--------------------------------------------------
+Moves per second:    31.89
+States per second:   2822.3234624
+KB per state:        0.0000
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:43
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        0.42 seconds
+Total moves:         14
+Memory used:         0.00 KB
+Peak memory used:    0.00 KB
+States evaluated:    1432
+--------------------------------------------------
+Moves per second:    33.65
+States per second:   3442.3076923
+KB per state:        0.0000
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:44
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        0.42 seconds
+Total moves:         14
+Memory used:         0.00 KB
+Peak memory used:    0.00 KB
+States evaluated:    1609
+--------------------------------------------------
+Moves per second:    33.33
+States per second:   3830.9523810
+KB per state:        0.0000
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:58:44
+--------------------------------------------------
+Has won: False
+Final game_state value: -1780
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        0.45 seconds
+Total moves:         14
+Memory used:         0.00 KB
+Peak memory used:    0.00 KB
+States evaluated:    1779
+--------------------------------------------------
+Moves per second:    31.39
+States per second:   3988.7892377
+KB per state:        0.0000
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:59:01
+--------------------------------------------------
+Has won: False
+Final game_state value: -750
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        1.83 seconds
+Total moves:         19
+Memory used:         31.16 KB
+Peak memory used:    40.40 KB
+States evaluated:    491
+--------------------------------------------------
+Moves per second:    10.38
+States per second:   268.1594757
+KB per state:        0.0635
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:59:38
+--------------------------------------------------
+Has won: False
+Final game_state value: -520
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        1.66 seconds
+Total moves:         23
+Memory used:         92.16 KB
+Peak memory used:    448.42 KB
+States evaluated:    408
+--------------------------------------------------
+Moves per second:    13.86
+States per second:   245.7831325
+KB per state:        0.2259
+==================================================
+
+==================================================
+Test performed at: 2025-04-06 23:59:58
+--------------------------------------------------
+Has won: True
+Final game_state value: 55400
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        19.00 seconds
+Total moves:         95
+Memory used:         87.04 KB
+Peak memory used:    96.37 KB
+States evaluated:    3509
+--------------------------------------------------
+Moves per second:    5.00
+States per second:   184.7230996
+KB per state:        0.0248
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 00:01:59
+--------------------------------------------------
+Has won: False
+Final game_state value: -1180
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        1.33 seconds
+Total moves:         28
+Memory used:         262.30 KB
+Peak memory used:    1642.63 KB
+States evaluated:    240
+--------------------------------------------------
+Moves per second:    20.99
+States per second:   179.9100450
+KB per state:        1.0929
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 00:02:14
+--------------------------------------------------
+Has won: True
+Final game_state value: 55400
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        14.32 seconds
+Total moves:         97
+Memory used:         87.67 KB
+Peak memory used:    96.99 KB
+States evaluated:    2863
+--------------------------------------------------
+Moves per second:    6.77
+States per second:   199.9441302
+KB per state:        0.0306
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:23:51
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           A*Algorithm
+Search depth:        2
+Time elapsed:        183.85 seconds
+Total moves:         360
+Memory used:         624.95 KB
+Peak memory used:    3538.59 KB
+States evaluated:    104908
+--------------------------------------------------
+Moves per second:    1.96
+States per second:   570.6266624
+KB per state:        0.0060
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:27:09
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           A*Algorithm
+Search depth:        2
+Time elapsed:        182.31 seconds
+Total moves:         360
+Memory used:         558.02 KB
+Peak memory used:    3471.16 KB
+States evaluated:    210922
+--------------------------------------------------
+Moves per second:    1.97
+States per second:   1156.9668579
+KB per state:        0.0026
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:31:17
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Weighted A*
+Search depth:        2
+Time elapsed:        193.89 seconds
+Total moves:         359
+Memory used:         625.68 KB
+Peak memory used:    4309.61 KB
+States evaluated:    98168
+--------------------------------------------------
+Moves per second:    1.85
+States per second:   506.3024777
+KB per state:        0.0064
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:35:53
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Weighted A*
+Search depth:        2
+Time elapsed:        182.21 seconds
+Total moves:         360
+Memory used:         548.64 KB
+Peak memory used:    3468.53 KB
+States evaluated:    104908
+--------------------------------------------------
+Moves per second:    1.98
+States per second:   575.7564116
+KB per state:        0.0052
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:40:04
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Weighted A*
+Search depth:        2
+Time elapsed:        194.06 seconds
+Total moves:         359
+Memory used:         451.67 KB
+Peak memory used:    3564.99 KB
+States evaluated:    104957
+--------------------------------------------------
+Moves per second:    1.85
+States per second:   540.8509783
+KB per state:        0.0043
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:41:54
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        20.98 seconds
+Total moves:         105
+Memory used:         151.84 KB
+Peak memory used:    161.22 KB
+States evaluated:    5969
+--------------------------------------------------
+Moves per second:    5.00
+States per second:   284.4954959
+KB per state:        0.0254
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:42:17
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        6.47 seconds
+Total moves:         98
+Memory used:         142.05 KB
+Peak memory used:    151.32 KB
+States evaluated:    1237
+--------------------------------------------------
+Moves per second:    15.16
+States per second:   191.3379737
+KB per state:        0.1148
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:42:55
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        7.68 seconds
+Total moves:         98
+Memory used:         75.01 KB
+Peak memory used:    84.33 KB
+States evaluated:    3988
+--------------------------------------------------
+Moves per second:    12.77
+States per second:   519.4737528
+KB per state:        0.0188
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 18:43:17
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        4
+Time elapsed:        18.31 seconds
+Total moves:         95
+Memory used:         91.37 KB
+Peak memory used:    100.70 KB
+States evaluated:    4596
+--------------------------------------------------
+Moves per second:    5.19
+States per second:   250.9692568
+KB per state:        0.0199
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 23:46:18
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        5.31 seconds
+Total moves:         92
+Memory used:         526.02 KB
+Peak memory used:    535.39 KB
+States evaluated:    776
+--------------------------------------------------
+Moves per second:    17.33
+States per second:   146.1944235
+KB per state:        0.6779
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 23:47:00
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        35.36 seconds
+Total moves:         96
+Memory used:         2355.33 KB
+Peak memory used:    2364.71 KB
+States evaluated:    4900
+--------------------------------------------------
+Moves per second:    2.71
+States per second:   138.5746606
+KB per state:        0.4807
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 23:47:18
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        5.14 seconds
+Total moves:         92
+Memory used:         449.31 KB
+Peak memory used:    458.63 KB
+States evaluated:    649
+--------------------------------------------------
+Moves per second:    17.89
+States per second:   126.1909391
+KB per state:        0.6923
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 23:50:03
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        5.79 seconds
+Total moves:         92
+Memory used:         527.95 KB
+Peak memory used:    537.33 KB
+States evaluated:    776
+--------------------------------------------------
+Moves per second:    15.89
+States per second:   134.0704907
+KB per state:        0.6803
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 23:51:01
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        7.70 seconds
+Total moves:         98
+Memory used:         536.23 KB
+Peak memory used:    545.55 KB
+States evaluated:    780
+--------------------------------------------------
+Moves per second:    12.72
+States per second:   101.2723968
+KB per state:        0.6875
+==================================================
+
+==================================================
+Test performed at: 2025-04-07 23:52:00
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        8.32 seconds
+Total moves:         98
+Memory used:         553.03 KB
+Peak memory used:    562.30 KB
+States evaluated:    801
+--------------------------------------------------
+Moves per second:    11.79
+States per second:   96.3319302
+KB per state:        0.6904
+==================================================
+
+
+==================================================
+Test performed at: 2025-04-08 00:04:50
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: False
+Final game_state value: -inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        0.64 seconds
+Total moves:         12
+Memory used:         121.65 KB
+Peak memory used:    130.93 KB
+States evaluated:    124
+--------------------------------------------------
+Moves per second:    18.84
+States per second:   194.6624804
+KB per state:        0.9811
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:05:02
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: False
+Final game_state value: -inf
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        0.53 seconds
+Total moves:         12
+Memory used:         122.93 KB
+Peak memory used:    132.20 KB
+States evaluated:    126
+--------------------------------------------------
+Moves per second:    22.81
+States per second:   239.5437262
+KB per state:        0.9757
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:05:25
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: False
+Final game_state value: -inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        0.58 seconds
+Total moves:         12
+Memory used:         128.31 KB
+Peak memory used:    137.64 KB
+States evaluated:    125
+--------------------------------------------------
+Moves per second:    20.55
+States per second:   214.0410959
+KB per state:        1.0265
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:07:32
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: False
+Final game_state value: -inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        0.58 seconds
+Total moves:         12
+Memory used:         119.01 KB
+Peak memory used:    128.39 KB
+States evaluated:    137
+--------------------------------------------------
+Moves per second:    20.55
+States per second:   234.5890411
+KB per state:        0.8687
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:07:51
+--------------------------------------------------
+Seed tested: 4
+--------------------------------------------------
+Has won: False
+Final game_state value: -inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        0.58 seconds
+Total moves:         14
+Memory used:         155.74 KB
+Peak memory used:    165.13 KB
+States evaluated:    206
+--------------------------------------------------
+Moves per second:    24.10
+States per second:   354.5611015
+KB per state:        0.7560
+==================================================
+
+
+==================================================
+Test performed at: 2025-04-08 00:12:11
+--------------------------------------------------
+Seed tested: 3
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        5.54 seconds
+Total moves:         103
+Memory used:         916.62 KB
+Peak memory used:    926.01 KB
+States evaluated:    1404
+--------------------------------------------------
+Moves per second:    18.61
+States per second:   253.6127168
+KB per state:        0.6529
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:12:28
+--------------------------------------------------
+Seed tested: 3
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        5
+Time elapsed:        6.36 seconds
+Total moves:         103
+Memory used:         1419.44 KB
+Peak memory used:    1428.83 KB
+States evaluated:    2075
+--------------------------------------------------
+Moves per second:    16.18
+States per second:   326.0527970
+KB per state:        0.6841
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:12:45
+--------------------------------------------------
+Seed tested: 3
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        7
+Time elapsed:        12.65 seconds
+Total moves:         104
+Memory used:         1199.68 KB
+Peak memory used:    1209.01 KB
+States evaluated:    2030
+--------------------------------------------------
+Moves per second:    8.22
+States per second:   160.4109048
+KB per state:        0.5910
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:14:17
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        4.06 seconds
+Total moves:         89
+Memory used:         796.38 KB
+Peak memory used:    805.77 KB
+States evaluated:    1201
+--------------------------------------------------
+Moves per second:    21.93
+States per second:   295.8856861
+KB per state:        0.6631
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:14:51
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        4
+Time elapsed:        4.16 seconds
+Total moves:         88
+Memory used:         1148.76 KB
+Peak memory used:    1158.18 KB
+States evaluated:    1634
+--------------------------------------------------
+Moves per second:    21.15
+States per second:   392.7884615
+KB per state:        0.7030
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:18:23
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        2.92 seconds
+Total moves:         92
+Memory used:         588.89 KB
+Peak memory used:    598.16 KB
+States evaluated:    835
+--------------------------------------------------
+Moves per second:    31.54
+States per second:   286.2529997
+KB per state:        0.7053
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 00:18:59
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        3
+Time elapsed:        3.06 seconds
+Total moves:         92
+Memory used:         641.81 KB
+Peak memory used:    651.13 KB
+States evaluated:    923
+--------------------------------------------------
+Moves per second:    30.07
+States per second:   301.6339869
+KB per state:        0.6953
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 01:59:52
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        3.69 seconds
+Total moves:         92
+Memory used:         139.35 KB
+Peak memory used:    148.72 KB
+States evaluated:    1801
+--------------------------------------------------
+Moves per second:    24.93
+States per second:   487.9436467
+KB per state:        0.0774
+==================================================
+
+==================================================
+Test performed at: 2025-04-08 02:01:38
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        4
+Time elapsed:        8.89 seconds
+Total moves:         87
+Memory used:         138.90 KB
+Peak memory used:    241.60 KB
+States evaluated:    5449
+--------------------------------------------------
+Moves per second:    9.78
+States per second:   612.7980207
+KB per state:        0.0255
+==================================================
+
+O DE CIMA É COM O VISITED E O DE BAIXO É COM O CHECK IF LOOP
+
+==================================================
+Test performed at: 2025-04-08 02:05:28
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        4
+Time elapsed:        37.74 seconds
+Total moves:         87
+Memory used:         140.82 KB
+Peak memory used:    150.15 KB
+States evaluated:    16974
+--------------------------------------------------
+Moves per second:    2.31
+States per second:   449.7257770
+KB per state:        0.0083
+==================================================
+
+==================================================
+Test performed at: 2025-04-10 03:02:51
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Weighted A*
+Search depth:        2
+Time elapsed:        210.04 seconds
+Total moves:         359
+Memory used:         643.28 KB
+Peak memory used:    4451.61 KB
+States evaluated:    98557
+--------------------------------------------------
+Moves per second:    1.71
+States per second:   469.2185008
+KB per state:        0.0065
+==================================================
+
+==================================================
+Test performed at: 2025-04-10 03:08:23
+--------------------------------------------------
+Seed tested: 2
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           A*Algorithm
+Search depth:        2
+Time elapsed:        228.18 seconds
+Total moves:         359
+Memory used:         637.16 KB
+Peak memory used:    3778.13 KB
+States evaluated:    107256
+--------------------------------------------------
+Moves per second:    1.57
+States per second:   470.0479006
+KB per state:        0.0059
+==================================================
+
+==================================================
+Test performed at: 2025-04-10 03:18:01
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Greedy
+Search depth:        2
+Time elapsed:        4.72 seconds
+Total moves:         92
+Memory used:         140.46 KB
+Peak memory used:    149.85 KB
+States evaluated:    1801
+--------------------------------------------------
+Moves per second:    19.50
+States per second:   381.8104728
+KB per state:        0.0780
+==================================================
+
+==================================================
+Test performed at: 2025-04-10 03:20:40
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           A*Algorithm
+Search depth:        2
+Time elapsed:        158.56 seconds
+Total moves:         123
+Memory used:         401.75 KB
+Peak memory used:    5158.15 KB
+States evaluated:    79930
+--------------------------------------------------
+Moves per second:    0.78
+States per second:   504.0930362
+KB per state:        0.0050
+==================================================
+
+==================================================
+Test performed at: 2025-04-10 03:23:29
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Weighted A*
+Search depth:        2
+Time elapsed:        151.30 seconds
+Total moves:         123
+Memory used:         428.62 KB
+Peak memory used:    5186.77 KB
+States evaluated:    79046
+--------------------------------------------------
+Moves per second:    0.81
+States per second:   522.4385666
+KB per state:        0.0054
+==================================================
+
+==================================================
+Test performed at: 2025-04-10 03:31:42
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           A*Algorithm
+Search depth:        2
+Time elapsed:        158.91 seconds
+Total moves:         123
+Memory used:         549.48 KB
+Peak memory used:    6754.44 KB
+States evaluated:    124093
+--------------------------------------------------
+Moves per second:    0.77
+States per second:   780.8765692
+KB per state:        0.0044
+==================================================
+
+==================================================
+Test performed at: 2025-04-10 03:34:26
+--------------------------------------------------
+Seed tested: 1
+--------------------------------------------------
+Has won: True
+Final game_state value: inf
+Algorithm:           Weighted A*
+Search depth:        2
+Time elapsed:        154.90 seconds
+Total moves:         123
+Memory used:         380.56 KB
+Peak memory used:    5155.06 KB
+States evaluated:    84703
+--------------------------------------------------
+Moves per second:    0.79
+States per second:   546.8378783
+KB per state:        0.0045
+==================================================
